@@ -1,6 +1,6 @@
 # Magic-Packet_Wake_On_LAN
 
-This repository contains an Arduino project for an ESP8266 device to interact with Blynk. Although the folder is named "Magic-Packet_Wake_On_LAN", the current sketch (`Magic-Packet_Wake_On_LAN.ino`) appears to be a basic Blynk template for an ESP8266 that connects to a WiFi network and communicates with the Blynk Cloud.
+This repository contains an Arduino project for an ESP8266 device to power on your PC or Laptop using Blynk app. Although the folder is named "Magic-Packet_Wake_On_LAN", the current sketch (`Magic-Packet_Wake_On_LAN.ino`) appears to be a basic Blynk template for an ESP8266 that connects to a WiFi network and communicates with the Blynk Cloud then send the packet from Blynk app to your Router and Router broadcast it.
 
 ## Features
 
